@@ -1,4 +1,4 @@
-# Project Context: Todo List (Rituali)
+# Project Context: Todo List (Rituaali)
 
 ## Tech Stack
 - **Backend:** NestJS, Prisma (v6), SQLite.
