@@ -1,0 +1,13 @@
+Desafio Prático: Criação de um Gerenciador de Tarefas (To-Do List)
+
+Objetivo: Implementar um aplicativo web simples (backend + persistência simples + Frontend).
+
+Requisitos Obrigatórios:
+1. Exibir uma lista de tarefas.
+2. Permitir adicionar novas tarefas à lista.
+3. Permitir marcar tarefas como concluídas.
+4. Persistência: Usar SQLite e/ou localStorage do navegador para simular o salvamento da lista entre sessões.
+
+Requisitos Opcionais (Se houver tempo):
+* Filtragem: Adicionar botões para filtrar as tarefas (Todas, Ativas, Concluídas).
+* Deleção: Permitir deletar tarefas.
